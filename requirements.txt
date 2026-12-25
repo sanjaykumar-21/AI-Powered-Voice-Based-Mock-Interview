@@ -1,0 +1,4 @@
+streamlit>=1.45,<2
+langchain-core>=1,<2
+langchain-groq>=1,<2
+groq>=0.33,<2
